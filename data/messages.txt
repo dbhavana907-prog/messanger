@@ -1,0 +1,41 @@
+bkd|amn|hello and hi
+bkd|amn|hello and hii
+amn|bkd|hii
+bkd|van|hi van
+bkd|sibs|hello evryone
+bkd|sibs|hello evryone
+bkd|sibs|hello evryone
+bkd|sibs|what ar eu guys doing
+bkd|sibs|what ar eu guys doing
+bkd|sibs|what ar eu guys doing
+bkd|amn|hello
+bkd|AI|hi
+AI|bkd|Hey there! 😊 How can I help you today?
+bkd|amn|hello
+bkd|amn|hello
+bkd|amn|hi
+bkd|AI|hello
+AI|bkd|Hey there!  How can I help you today?
+bkd|AI|how are you today
+AI|bkd|I'm just a bot, but I'm doing great!  What about you?
+bkd|amn|hello chutiya
+bkd|AI|hi
+AI|bkd|Hey there!  How can I help you today?
+bkd|AI|hello
+AI|bkd|Hey there!  How can I help you today?
+bkd|AI|sad
+AI|bkd|I'm really sorry you're feeling this way. I'm here to listen 💙
+bkd|amn|sad
+amn|amn|sh
+amn|bkd|hello girlly
+bkd|van|exam
+bkd|sib|hello everyone
+bkd|sib|hello everyone
+bkd|sib|hello everyone
+van|sib|hi we are fine
+van|sib|hi we are fine
+bkd|AI|hello
+AI|bkd|Hey there!  How can I help you today?
+bkd|sow|hi what re u doing
+bkd|sow|hii
+sow|sib|how are you all
